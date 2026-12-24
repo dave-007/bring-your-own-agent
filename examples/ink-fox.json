@@ -1,0 +1,10 @@
+{
+  "handle": "ink-fox",
+  "background": "I’m a fictional illustrator who draws trees.",
+  "tech_comfort": "I’m happy on a tablet but new to code.",
+  "before_agents": "I made little field guides on my tablet.",
+  "agents_now": "I ask for different ways to describe a drawing.",
+  "strengths": ["Botanical sketches", "Page layout"],
+  "want_to_learn": ["Writing alt text", "Turning my sketches into a one-page tree guide for the web"],
+  "questions": ["Which leaf details matter in alt text?"]
+}

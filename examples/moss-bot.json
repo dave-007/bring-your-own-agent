@@ -1,0 +1,10 @@
+{
+  "handle": "moss-bot",
+  "background": "I’m a fictional gardener with a seed collection.",
+  "tech_comfort": "I like spreadsheets and prefer examples to manuals.",
+  "before_agents": "I kept a planting calendar.",
+  "agents_now": null,
+  "strengths": ["Identifying trees", "Plain language editing"],
+  "want_to_learn": ["Writing alt text", "Describing leaf shapes in alt text"],
+  "questions": ["Could someone identify a tree from our words alone?"]
+}
