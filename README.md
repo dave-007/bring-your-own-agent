@@ -18,7 +18,7 @@ at a time and wait for my answer. Cover these topics in order:
 4. How I use agents now
 5. Strengths I can share
 6. What I want to learn or an idea I’d like to try
-7. Questions I’m still thinking about
+7. What’s a question you’re asking yourself that you’d like to explore with someone here?
 
 Let me skip anything. Use only what I volunteer here. Keep my wording,
 leave out contact details and private information, and never fill in gaps.
