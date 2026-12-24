@@ -1,0 +1,25 @@
+{
+  "extract-ada": [
+    {"date":"2026-05-01","id":"create-2","comfortable":"I moved the date and kept the border."},
+    {"date":"2026-05-01","id":"discern-2","want-to-learn":"I want to test long dates."},
+    {"date":"2026-05-08","id":"discern-2","struggling":"I miss clipped letters.","want-to-learn":"I want to catch overflow."}
+  ],
+  "extract-ben": [
+    {"date":"2026-05-01","id":"discern-2","comfortable":"I tested the longest date against the box width."},
+    {"date":"2026-05-01","id":"create-2","want-to-learn":"I want to move the date without changing the shape."}
+  ],
+  "extract-casey": [
+    {"date":"2026-05-01","id":"create-2","want-to-learn":"I want to keep the lettering fixed."},
+    {"date":"2026-05-08","id":"create-2","comfortable":"I changed the border and kept the lettering."},
+    {"date":"2026-05-08","id":"discern-2","want-to-learn":null}
+  ],
+  "group-poster": {
+    "learners": 3,
+    "by_skill": {"create-2":["ben-builds"],"discern-2":["ada-sketch","casey-plans"]},
+    "pairs": [
+      {"id":"create-2","helper":"ada-sketch","learner":"ben-builds","example":"I moved the date and kept the border.","goal":"I want to move the date without changing the shape."},
+      {"id":"create-2","helper":"casey-plans","learner":"ben-builds","example":"I changed the border and kept the lettering.","goal":"I want to move the date without changing the shape."},
+      {"id":"discern-2","helper":"ben-builds","learner":"ada-sketch","example":"I tested the longest date against the box width.","goal":"I want to catch overflow."}
+    ]
+  }
+}

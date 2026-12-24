@@ -88,3 +88,9 @@ walkthrough/people/ben-builds.json and walkthrough/people/casey-plans.json.
 ### One tiny experiment
 
 In **10 minutes**, start with the editable paper-cut date design. Casey asks Ada to change `SAT 14 JUNE` to `SATURDAY 14 JUNE`. Ben keeps his hands off the keyboard and offers verbal help only if asked. **Human-checkable pass:** Ada makes the change herself within 10 minutes, and Casey can read the full date inside the shape without title overlap. If either check fails, ask what to adjust; this is a proposed experiment, not a reported result.
+
+## A second check-in
+
+The [fictional follow-up evals](../evals/) ask what changed since the first poster conversation. The [expected records](../evals/expected.json) show three distinct learners. Ada’s repeated request to test dates counts once. Casey now keeps the lettering fixed while changing the border, so only Ben still asks for visual direction on that skill. Ada or Casey could show him how. Ben’s longest-date test could help Ada catch clipped letters. Casey also wants to test tricky inputs but skipped the goal, so ask what to try before suggesting a match.
+
+**Proposed ten-minute test** — Ben shows how he checks width. Ada tries a longer date herself and flags any clipping. Casey compares Ada’s call with the visible edge of the cutout on both a fitting and an overflowing date. Do both calls match?
