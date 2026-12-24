@@ -1,0 +1,27 @@
+{
+  "extract-ada": {
+    "handle": "ada-sketch",
+    "replies": [
+      "2026-05-01 create-2 comfortable. Example: I moved the date and kept the border.",
+      "2026-05-01 discern-2 want-to-learn. Goal: I want to test long dates.",
+      "2026-05-08 discern-2 struggling and want-to-learn. Challenge: I miss clipped letters. Goal: I want to catch overflow."
+    ]
+  },
+  "extract-ben": {
+    "handle": "ben-builds",
+    "replies": [
+      "2026-05-01 discern-2 comfortable. Example: I tested the longest date against the box width.",
+      "2026-05-01 create-2 want-to-learn. Goal: I want to move the date without changing the shape.",
+      "2026-05-08 teach-1: I’ll skip this one."
+    ]
+  },
+  "extract-casey": {
+    "handle": "casey-plans",
+    "replies": [
+      "2026-05-01 create-2 want-to-learn. Goal: I want to keep the lettering fixed.",
+      "2026-05-08 create-2 comfortable. Example: I changed the border and kept the lettering.",
+      "2026-05-08 discern-2 want-to-learn. I’ll skip the goal.",
+      "2026-05-08 ask-1 comfortable. Keep this whole answer private. I wrote a brief for the blue team."
+    ]
+  }
+}
