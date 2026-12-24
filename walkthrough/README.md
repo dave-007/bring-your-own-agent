@@ -65,6 +65,8 @@ walkthrough/people/ben-builds.json and walkthrough/people/casey-plans.json.
 
 **Imagined working session:** The profiles suggest these pairings; this dialogue is invented to show how a session might go.
 
+> **Group agent:** “Casey wants volunteers to keep event details current. Ada, what should a volunteer be able to change without asking you to redraw it?”
+>
 > **Ben:** “Ada, what if the date sits in a bold paper-cut shape? I can make that field editable.”
 >
 > **Ada:** “A box in the corner could make the poster feel like a form.”
@@ -77,14 +79,12 @@ walkthrough/people/ben-builds.json and walkthrough/people/casey-plans.json.
 >
 > **Casey:** “Then I’ll turn that into one update task for a volunteer. Let’s try Ada’s shape idea.”
 
-**Concrete change request:** “Move the date into a paper-cut shape at the lower right; keep it editable as `DATE` and leave clear space around it.” **Pass** if replacing `DATE` with `SAT 14 JUNE` leaves the full date legible, inside the shape, and doesn’t cover the event title. **Fail** if any part clips, overlaps the title or becomes too small to read.
-
 ### Pair ideas
 
-- Ada and Ben: Ada practices image direction by describing the paper-cut shape; Ben practices turning that direction into an editable field. Each can ask for a revision before they test it.
-- Ben and Casey: Ben practices making a small date field; Casey practices checking whether a volunteer can update it and names any missing step. Ben can adjust the field from Casey’s feedback.
-- Casey and Ada: Casey practices turning a vague critique into one task; Ada practices directing the eye toward the event details. Casey can say what needs attention, and Ada can choose how to show it.
+- **Ada and Ben** — Ada shows Ben how the cutout draws the eye. Ben talks Ada through changing the date in code while she types.
+- **Ben and Casey** — Ben shows Casey how to find the date variable and change it. Casey shows Ben how to turn “it looks wrong” into feedback someone can act on.
+- **Casey and Ada** — Casey helps Ada ask for one specific piece of feedback. Ada helps Casey direct the artwork by choosing where someone should look first.
 
 ### One tiny experiment
 
-In **10 minutes**, start with the editable paper-cut date design. Casey asks Ada to change `SAT 14 JUNE` to `SATURDAY 14 JUNE`. Ben keeps the keyboard away and offers verbal help only if asked. **Human-checkable pass:** Ada makes the change herself within 10 minutes, and Casey can read the full date inside the shape without title overlap. If either check fails, ask what to adjust; this is a proposed experiment, not a reported result.
+In **10 minutes**, start with the editable paper-cut date design. Casey asks Ada to change `SAT 14 JUNE` to `SATURDAY 14 JUNE`. Ben keeps his hands off the keyboard and offers verbal help only if asked. **Human-checkable pass:** Ada makes the change herself within 10 minutes, and Casey can read the full date inside the shape without title overlap. If either check fails, ask what to adjust; this is a proposed experiment, not a reported result.
