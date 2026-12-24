@@ -1,6 +1,6 @@
 # Three people, one poster
 
-**Fictional practice session.** Ada, Ben and Casey are made-up people; these profiles are separate from participant profiles and the repository’s example set.
+**Fictional practice session.** Ada, Ben and Casey are made-up people. These profiles are separate from participant profiles and the repository’s example set.
 
 They want a small market poster whose date can change. Each person answered the starter interview in order, one question at a time. The seven prompts and their short answers are below; each linked JSON file is the exact profile they reviewed.
 
@@ -44,7 +44,14 @@ They want a small market poster whose date can change. Each person answered the 
 
 **Fictional result, using only the three profiles above.**
 
-Replay prompt: `Apply the repository’s group prompt to only walkthrough/people/*.json.`
+Replay prompt:
+
+```text
+Use the “Ask about the group” prompt at
+https://github.com/dave-007/bring-your-own-agent#ask-about-the-group
+on only these fictional files: walkthrough/people/ada-sketch.json,
+walkthrough/people/ben-builds.json and walkthrough/people/casey-plans.json.
+```
 
 **Distinct learners:** 3 — ada-sketch, ben-builds, casey-plans.
 
@@ -54,18 +61,30 @@ Replay prompt: `Apply the repository’s group prompt to only walkthrough/people
 | managing feedback | 2 | ada-sketch, ben-builds |
 | image direction | 2 | ben-builds, casey-plans |
 
-**Strengths to combine:** Ada catches when lively art makes the words hard to read; Ben can turn requests into checks; Casey makes sure the date and next step have an owner. Together they can make a poster that looks inviting and stays accurate when its date changes.
+**Different priorities:** Ada wants lively art with readable words. Ben wants a clear visual direction and a check he can test. Casey wants an event date volunteers can update without losing track of the next step. Together their strengths could make a poster that is inviting and stays accurate when its date changes.
 
-**A bit of back-and-forth:** Ben suggests a large date in the corner. Ada worries it will feel like a form pasted over the art. Casey asks which information must stay readable if the date moves. Ada changes her mind: “Let’s keep the date bold, but tuck it into a paper-cut shape that belongs in the picture.” Ben sketches a date field that can change without moving the rest of the layout.
+**Imagined working session:** The profiles suggest these pairings; this dialogue is invented to show how a session might go.
+
+> **Ben:** “Ada, what if the date sits in a bold paper-cut shape? I can make that field editable.”
+>
+> **Ada:** “A box in the corner could make the poster feel like a form.”
+>
+> **Casey:** “Which detail must stay readable when the date changes? I can help make that one clear check.”
+>
+> **Ben:** “Could we try `SAT 14 JUNE` in the shape and check that it stays inside?”
+>
+> **Ada:** “Yes. Keep the date bold, but make the shape part of the picture. I’ll help direct the eye toward it.”
+>
+> **Casey:** “Then I’ll turn that into one update task for a volunteer. Let’s try Ada’s shape idea.”
 
 **Concrete change request:** “Move the date into a paper-cut shape at the lower right; keep it editable as `DATE` and leave clear space around it.” **Pass** if replacing `DATE` with `SAT 14 JUNE` leaves the full date legible, inside the shape, and doesn’t cover the event title. **Fail** if any part clips, overlaps the title or becomes too small to read.
 
 ### Pair ideas
 
-- Ada and Ben: Ada describes a visual feeling; Ben turns it into a quick readability check.
-- Ben and Casey: Ben makes the date field; Casey checks whether a volunteer can update it without disturbing the layout.
-- Casey and Ada: Casey brings the event essentials; Ada shows how to fit them into an image with a clear focal point.
+- Ada and Ben: Ada practices image direction by describing the paper-cut shape; Ben practices turning that direction into an editable field. Each can ask for a revision before they test it.
+- Ben and Casey: Ben practices making a small date field; Casey practices checking whether a volunteer can update it and names any missing step. Ben can adjust the field from Casey’s feedback.
+- Casey and Ada: Casey practices turning a vague critique into one task; Ada practices directing the eye toward the event details. Casey can say what needs attention, and Ada can choose how to show it.
 
 ### One tiny experiment
 
-In **10 minutes**, Ada and Ben make two poster sketches: one with a fixed date and one with the editable paper-cut date. Casey swaps in `SAT 14 JUNE` on both. **Observable test:** pass if the whole date stays readable and inside its shape on the editable sketch, with no title overlap; otherwise fail. Ask each other what to adjust, then stop at the timer.
+In **10 minutes**, start with the editable paper-cut date design. Casey asks Ada to change `SAT 14 JUNE` to `SATURDAY 14 JUNE`. Ben keeps the keyboard away and offers verbal help only if asked. **Human-checkable pass:** Ada makes the change herself within 10 minutes, and Casey can read the full date inside the shape without title overlap. If either check fails, ask what to adjust; this is a proposed experiment, not a reported result.
