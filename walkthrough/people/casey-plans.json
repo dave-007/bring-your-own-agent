@@ -1,0 +1,10 @@
+{
+  "handle": "casey-plans",
+  "background": "I coordinate a volunteer-run weekend market.",
+  "tech_comfort": "I’m happy to experiment if the steps are clear and the result is useful.",
+  "before_agents": "I kept meeting notes, owners and dates in shared documents.",
+  "agents_now": "I use agents to turn messy notes into action lists and follow-up questions.",
+  "strengths": ["I notice when a plan has no owner, deadline or next step."],
+  "want_to_learn": ["writing code", "image direction"],
+  "questions": ["Could a tiny tool make it easier to keep event details current?"]
+}

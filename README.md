@@ -4,6 +4,8 @@
 
 Make a profile to keep or share, or [try the group prompt](#ask-about-the-group) with fictional people.
 
+See a [fictional artist, developer and project manager learn together](walkthrough/) in a sample group session.
+
 ## Start here
 
 Copy this into any chat. Only include details you’d share in public.

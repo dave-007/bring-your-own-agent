@@ -1,0 +1,10 @@
+{
+  "handle": "ben-builds",
+  "background": "I build small web tools for community groups.",
+  "tech_comfort": "I’m at home in code, and still a beginner at visual choices.",
+  "before_agents": "I wrote scripts, fixed bugs and learned by making tiny projects.",
+  "agents_now": "I ask agents to draft code, explain errors and suggest tests; I check each change myself.",
+  "strengths": ["I can turn a vague request into a small test and explain what passed."],
+  "want_to_learn": ["image direction", "managing feedback"],
+  "questions": ["How do I give an image maker enough direction without prescribing every detail?"]
+}
