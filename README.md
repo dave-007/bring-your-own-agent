@@ -38,6 +38,8 @@ Don’t save files, commit, post or share anything.
 
 **Chat only** — Copy your JSON into a local note outside Git. It stays out of the group results.
 
+**No GitHub or agent?** Volunteer as a scribe and help capture notes by editing a text file in a web page—no account, JSON, or PR needed.
+
 **Want to share?** Your fork, commits and pull request (PR) are public. Your profile and account details can remain visible even if the PR closes without merging.
 
 1. Check that your handle is present and unused in [profiles/](profiles/). Review the exact JSON and your Git commit details. Continue only if you approve sharing them publicly.
